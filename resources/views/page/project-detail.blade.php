@@ -12,7 +12,7 @@
     <div class="col-md-7">
         <div class="card h-100 shadow-sm border-0">
             <div class="ratio ratio-16x9">
-                <img src="{{ asset('images/' . $project->image) }}" alt="{{ $project->title }}" class="img-fluid w-100 h-100 object-fit-cover">
+                <img src="{{ $project->image_url }}" alt="{{ $project->title }}" class="img-fluid w-100 h-100 object-fit-cover">
             </div>
         </div>
     </div>

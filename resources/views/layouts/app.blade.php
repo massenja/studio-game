@@ -18,7 +18,7 @@
     <div class="{{ Request::is('/') ? 'flex-grow-1 p-0' : 'container flex-grow-1' }}">
         @yield('content')
     </div>
-    @include('partials.footer');
+    @include('partials.footer')
 </body>
 
 </html>

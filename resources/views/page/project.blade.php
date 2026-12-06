@@ -12,7 +12,7 @@
     <div class="col-md-4">
         <div class="card h-100 shadow-sm border-0">
             <a href="{{ route('project.show', $project->id) }}" class="d-block">
-                <img src="{{ asset('images/' . $project->image) }}" alt="Project Image"
+                <img src="{{ $project->image_url }}" alt="{{ $project->title }}"
                     class="card-img-top"
                     style="height: 200px; object-fit: cover;">
             </a>
