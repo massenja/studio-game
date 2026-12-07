@@ -20,7 +20,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'admin@example.com'],
             [
                 'name' => 'adminwok',
-                'password' => Hash::make('adminwok'),
+                'password' => Hash::make('admin'),
             ],
         );
         $admin->is_admin = true;

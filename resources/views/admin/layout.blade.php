@@ -26,9 +26,9 @@
                     <li class="nav-item">
                         <a class="nav-link {{ request()->routeIs('admin.project.*') ? 'active fw-bold' : '' }}" href="{{ route('admin.project.index') }}">Kelola Game</a>
                     </li>
-                    <li class="nav-item">
+                    <!-- <li class="nav-item">
                         <a class="nav-link" href="{{ route('project.index') }}">Lihat Website</a>
-                    </li>
+                    </li> -->
                     <li class="nav-item ms-lg-2">
                         <form action="{{ route('admin.logout') }}" method="POST">
                             @csrf

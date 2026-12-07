@@ -17,7 +17,7 @@
 <div class="row g-3">
     <div class="col-md-6 mb-3">
         <label for="teknologi" class="form-label fw-semibold">Teknologi</label>
-        <input id="teknologi" name="teknologi" value="{{ old('teknologi', $project->teknologi ?? '') }}" class="form-control @error('teknologi') is-invalid @enderror" maxlength="255" placeholder="Contoh: Unity, C#">
+        <input id="teknologi" name="teknologi" value="{{ old('teknologi', $project->teknologi ?? '') }}" class="form-control @error('teknologi') is-invalid @enderror" maxlength="255">
         @error('teknologi')
             <div class="invalid-feedback">{{ $message }}</div>
         @enderror
@@ -33,7 +33,7 @@
 
 <div class="mb-3">
     <label for="platform" class="form-label fw-semibold">Platform</label>
-    <input id="platform" name="platform" value="{{ old('platform', $project->platform ?? '') }}" class="form-control @error('platform') is-invalid @enderror" maxlength="255" placeholder="Contoh: PC, Nintendo Switch">
+    <input id="platform" name="platform" value="{{ old('platform', $project->platform ?? '') }}" class="form-control @error('platform') is-invalid @enderror" maxlength="255">
     @error('platform')
         <div class="invalid-feedback">{{ $message }}</div>
     @enderror
